@@ -1,0 +1,14 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and API credentials
+.env
+
+# Runtime logs
+*.log
+
+# Trained model artifact exceeds GitHub's regular file-size limit
+*.pkl

@@ -1,0 +1,470 @@
+{
+  "features_path": ".pi/data/features.csv",
+  "model_path": "results/app_classifier_model.pkl",
+  "total_flows": 71,
+  "predicted_distribution": {
+    "BROWSING": 43,
+    "FT": 13,
+    "VPN-BROWSING": 8,
+    "VPN-FT": 7
+  },
+  "predictions": [
+    {
+      "row_index": 0,
+      "predicted_application": "BROWSING",
+      "flow_id": "103.10.124.5:443-192.168.1.16:53924-tcp"
+    },
+    {
+      "row_index": 1,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "103.10.125.23:443-192.168.1.16:62091-tcp"
+    },
+    {
+      "row_index": 2,
+      "predicted_application": "BROWSING",
+      "flow_id": "103.28.54.102:443-192.168.1.16:53922-tcp"
+    },
+    {
+      "row_index": 3,
+      "predicted_application": "FT",
+      "flow_id": "103.74.123.128:443-192.168.1.16:49691-tcp"
+    },
+    {
+      "row_index": 4,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.26.4.65:443-192.168.1.16:53931-tcp"
+    },
+    {
+      "row_index": 5,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63638-tcp"
+    },
+    {
+      "row_index": 6,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63639-tcp"
+    },
+    {
+      "row_index": 7,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63640-tcp"
+    },
+    {
+      "row_index": 8,
+      "predicted_application": "BROWSING",
+      "flow_id": "125.234.139.197:443-192.168.1.16:60129-tcp"
+    },
+    {
+      "row_index": 9,
+      "predicted_application": "BROWSING",
+      "flow_id": "125.234.139.197:443-192.168.1.16:63996-tcp"
+    },
+    {
+      "row_index": 10,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.107.5.93:443-192.168.1.16:63649-tcp"
+    },
+    {
+      "row_index": 11,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.114.167.208:443-192.168.1.16:61094-tcp"
+    },
+    {
+      "row_index": 12,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.114.167.208:443-192.168.1.16:61733-tcp"
+    },
+    {
+      "row_index": 13,
+      "predicted_application": "FT",
+      "flow_id": "130.33.204.190:443-192.168.1.16:49730-tcp"
+    },
+    {
+      "row_index": 14,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.36.1:443-192.168.1.16:49720-tcp"
+    },
+    {
+      "row_index": 15,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.36.1:443-192.168.1.16:54369-tcp"
+    },
+    {
+      "row_index": 16,
+      "predicted_application": "FT",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49715-tcp"
+    },
+    {
+      "row_index": 17,
+      "predicted_application": "FT",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49716-tcp"
+    },
+    {
+      "row_index": 18,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49718-tcp"
+    },
+    {
+      "row_index": 19,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.46.1:443-192.168.1.16:50568-tcp"
+    },
+    {
+      "row_index": 20,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.46.1:443-192.168.1.16:50569-tcp"
+    },
+    {
+      "row_index": 21,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:53919-tcp"
+    },
+    {
+      "row_index": 22,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:63637-tcp"
+    },
+    {
+      "row_index": 23,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:63641-tcp"
+    },
+    {
+      "row_index": 24,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:63642-tcp"
+    },
+    {
+      "row_index": 25,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:63643-tcp"
+    },
+    {
+      "row_index": 26,
+      "predicted_application": "BROWSING",
+      "flow_id": "173.222.146.99:443-192.168.1.16:63645-tcp"
+    },
+    {
+      "row_index": 27,
+      "predicted_application": "FT",
+      "flow_id": "18.205.100.23:443-192.168.1.16:61710-tcp"
+    },
+    {
+      "row_index": 28,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:49702-tcp"
+    },
+    {
+      "row_index": 29,
+      "predicted_application": "BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:51754-tcp"
+    },
+    {
+      "row_index": 30,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:53271-tcp"
+    },
+    {
+      "row_index": 31,
+      "predicted_application": "BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:54841-tcp"
+    },
+    {
+      "row_index": 32,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:55274-tcp"
+    },
+    {
+      "row_index": 33,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:56241-tcp"
+    },
+    {
+      "row_index": 34,
+      "predicted_application": "BROWSING",
+      "flow_id": "184.32.203.13:443-192.168.1.16:64110-tcp"
+    },
+    {
+      "row_index": 35,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "192.168.1.16:49689-32.193.153.179:443-tcp"
+    },
+    {
+      "row_index": 36,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:49729-20.201.214.0:443-tcp"
+    },
+    {
+      "row_index": 37,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:49732-40.90.8.153:443-tcp"
+    },
+    {
+      "row_index": 38,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:49736-52.168.117.171:443-tcp"
+    },
+    {
+      "row_index": 39,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:49811-35.84.232.242:443-tcp"
+    },
+    {
+      "row_index": 40,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:51243-23.218.157.51:443-tcp"
+    },
+    {
+      "row_index": 41,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:53437-35.84.232.242:443-tcp"
+    },
+    {
+      "row_index": 42,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:53917-52.26.39.125:443-tcp"
+    },
+    {
+      "row_index": 43,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:53927-45.121.184.101:443-tcp"
+    },
+    {
+      "row_index": 44,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:55056-204.79.197.203:443-tcp"
+    },
+    {
+      "row_index": 45,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:56967-20.205.243.168:443-tcp"
+    },
+    {
+      "row_index": 46,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:56971-96.17.180.48:443-tcp"
+    },
+    {
+      "row_index": 47,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:56975-23.215.7.28:443-tcp"
+    },
+    {
+      "row_index": 48,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:56976-72.25.64.32:443-tcp"
+    },
+    {
+      "row_index": 49,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:57492-204.79.197.222:443-tcp"
+    },
+    {
+      "row_index": 50,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:60733-52.26.39.125:443-tcp"
+    },
+    {
+      "row_index": 51,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:61093-35.84.232.242:443-tcp"
+    },
+    {
+      "row_index": 52,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:61703-23.40.63.29:443-tcp"
+    },
+    {
+      "row_index": 53,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "192.168.1.16:61704-23.40.63.29:443-tcp"
+    },
+    {
+      "row_index": 54,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:61705-23.40.63.29:443-tcp"
+    },
+    {
+      "row_index": 55,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:61707-3.232.232.227:443-tcp"
+    },
+    {
+      "row_index": 56,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:61708-23.40.63.29:443-tcp"
+    },
+    {
+      "row_index": 57,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:61709-23.40.63.29:443-tcp"
+    },
+    {
+      "row_index": 58,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:61715-32.197.141.93:443-tcp"
+    },
+    {
+      "row_index": 59,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:61720-3.232.232.227:443-tcp"
+    },
+    {
+      "row_index": 60,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:61721-32.197.141.93:443-tcp"
+    },
+    {
+      "row_index": 61,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:61722-32.197.141.93:443-tcp"
+    },
+    {
+      "row_index": 62,
+      "predicted_application": "VPN-FT",
+      "flow_id": "192.168.1.16:61723-32.197.141.93:443-tcp"
+    },
+    {
+      "row_index": 63,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:61724-32.197.141.93:443-tcp"
+    },
+    {
+      "row_index": 64,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "192.168.1.16:61726-34.192.8.224:443-tcp"
+    },
+    {
+      "row_index": 65,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:61727-72.25.64.32:443-tcp"
+    },
+    {
+      "row_index": 66,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:61735-3.91.171.216:443-tcp"
+    },
+    {
+      "row_index": 67,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:63644-199.232.211.52:443-tcp"
+    },
+    {
+      "row_index": 68,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:63646-199.232.211.52:443-tcp"
+    },
+    {
+      "row_index": 69,
+      "predicted_application": "FT",
+      "flow_id": "192.168.1.16:63647-199.232.215.52:443-tcp"
+    },
+    {
+      "row_index": 70,
+      "predicted_application": "BROWSING",
+      "flow_id": "192.168.1.16:65003-57.144.152.145:443-tcp"
+    }
+  ],
+  "sample_predictions": [
+    {
+      "row_index": 0,
+      "predicted_application": "BROWSING",
+      "flow_id": "103.10.124.5:443-192.168.1.16:53924-tcp"
+    },
+    {
+      "row_index": 1,
+      "predicted_application": "VPN-BROWSING",
+      "flow_id": "103.10.125.23:443-192.168.1.16:62091-tcp"
+    },
+    {
+      "row_index": 2,
+      "predicted_application": "BROWSING",
+      "flow_id": "103.28.54.102:443-192.168.1.16:53922-tcp"
+    },
+    {
+      "row_index": 3,
+      "predicted_application": "FT",
+      "flow_id": "103.74.123.128:443-192.168.1.16:49691-tcp"
+    },
+    {
+      "row_index": 4,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.26.4.65:443-192.168.1.16:53931-tcp"
+    },
+    {
+      "row_index": 5,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63638-tcp"
+    },
+    {
+      "row_index": 6,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63639-tcp"
+    },
+    {
+      "row_index": 7,
+      "predicted_application": "BROWSING",
+      "flow_id": "104.83.197.78:443-192.168.1.16:63640-tcp"
+    },
+    {
+      "row_index": 8,
+      "predicted_application": "BROWSING",
+      "flow_id": "125.234.139.197:443-192.168.1.16:60129-tcp"
+    },
+    {
+      "row_index": 9,
+      "predicted_application": "BROWSING",
+      "flow_id": "125.234.139.197:443-192.168.1.16:63996-tcp"
+    },
+    {
+      "row_index": 10,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.107.5.93:443-192.168.1.16:63649-tcp"
+    },
+    {
+      "row_index": 11,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.114.167.208:443-192.168.1.16:61094-tcp"
+    },
+    {
+      "row_index": 12,
+      "predicted_application": "BROWSING",
+      "flow_id": "13.114.167.208:443-192.168.1.16:61733-tcp"
+    },
+    {
+      "row_index": 13,
+      "predicted_application": "FT",
+      "flow_id": "130.33.204.190:443-192.168.1.16:49730-tcp"
+    },
+    {
+      "row_index": 14,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.36.1:443-192.168.1.16:49720-tcp"
+    },
+    {
+      "row_index": 15,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.36.1:443-192.168.1.16:54369-tcp"
+    },
+    {
+      "row_index": 16,
+      "predicted_application": "FT",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49715-tcp"
+    },
+    {
+      "row_index": 17,
+      "predicted_application": "FT",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49716-tcp"
+    },
+    {
+      "row_index": 18,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.46.1:443-192.168.1.16:49718-tcp"
+    },
+    {
+      "row_index": 19,
+      "predicted_application": "BROWSING",
+      "flow_id": "162.159.46.1:443-192.168.1.16:50568-tcp"
+    }
+  ]
+}

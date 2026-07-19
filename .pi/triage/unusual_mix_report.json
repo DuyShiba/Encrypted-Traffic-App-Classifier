@@ -1,0 +1,31 @@
+{
+  "triage_mode": "deepseek_deepseek-chat",
+  "provider": "deepseek",
+  "deepseek_model": "deepseek-chat",
+  "severity": "medium",
+  "summary": "Phân tích 71 luồng: Browsing chiếm ưu thế (60.56%), FT 18.31%, VPN-Browsing 11.27%, VPN-FT 9.86%. Phát hiện tỷ lệ FT và VPN-FT cao bất thường, có thể là dấu hiệu exfiltration hoặc sử dụng VPN trái phép.",
+  "flags": [
+    "FT cao (18.31%)",
+    "VPN-FT cao (9.86%)",
+    "VPN-Browsing (11.27%)",
+    "Exfiltration tiềm nghi"
+  ],
+  "reviewed_total_flows": 71,
+  "app_mix": {
+    "total_flows": 71,
+    "application_counts": {
+      "BROWSING": 43,
+      "FT": 13,
+      "VPN-BROWSING": 8,
+      "VPN-FT": 7
+    },
+    "application_percentages": {
+      "BROWSING": 60.56,
+      "FT": 18.31,
+      "VPN-BROWSING": 11.27,
+      "VPN-FT": 9.86
+    },
+    "dominant_application": "BROWSING"
+  },
+  "prompt_used": "Phân tích application mix của encrypted traffic. Hãy flag các mix bất thường như file transfer cao, VPN cao, exfiltration tiềm nghi, hoặc dominant class không kỳ vọng. Trả về JSON với triage_mode, severity, summary, flags.\n\napp_mix_summary={\"total_flows\": 71, \"application_counts\": {\"BROWSING\": 43, \"FT\": 13, \"VPN-BROWSING\": 8, \"VPN-FT\": 7}, \"application_percentages\": {\"BROWSING\": 60.56, \"FT\": 18.31, \"VPN-BROWSING\": 11.27, \"VPN-FT\": 9.86}, \"dominant_application\": \"BROWSING\"}\nclassification_result_sample=[{\"row_index\": 0, \"predicted_application\": \"BROWSING\", \"flow_id\": \"103.10.124.5:443-192.168.1.16:53924-tcp\"}, {\"row_index\": 1, \"predicted_application\": \"VPN-BROWSING\", \"flow_id\": \"103.10.125.23:443-192.168.1.16:62091-tcp\"}, {\"row_index\": 2, \"predicted_application\": \"BROWSING\", \"flow_id\": \"103.28.54.102:443-192.168.1.16:53922-tcp\"}, {\"row_index\": 3, \"predicted_application\": \"FT\", \"flow_id\": \"103.74.123.128:443-192.168.1.16:49691-tcp\"}, {\"row_index\": 4, \"predicted_application\": \"BROWSING\", \"flow_id\": \"104.26.4.65:443-192.168.1.16:53931-tcp\"}, {\"row_index\": 5, \"predicted_application\": \"BROWSING\", \"flow_id\": \"104.83.197.78:443-192.168.1.16:63638-tcp\"}, {\"row_index\": 6, \"predicted_application\": \"BROWSING\", \"flow_id\": \"104.83.197.78:443-192.168.1.16:63639-tcp\"}, {\"row_index\": 7, \"predicted_application\": \"BROWSING\", \"flow_id\": \"104.83.197.78:443-192.168.1.16:63640-tcp\"}, {\"row_index\": 8, \"predicted_application\": \"BROWSING\", \"flow_id\": \"125.234.139.197:443-192.168.1.16:60129-tcp\"}, {\"row_index\": 9, \"predicted_application\": \"BROWSING\", \"flow_id\": \"125.234.139.197:443-192.168.1.16:63996-tcp\"}, {\"row_index\": 10, \"predicted_application\": \"BROWSING\", \"flow_id\": \"13.107.5.93:443-192.168.1.16:63649-tcp\"}, {\"row_index\": 11, \"predicted_application\": \"BROWSING\", \"flow_id\": \"13.114.167.208:443-192.168.1.16:61094-tcp\"}, {\"row_index\": 12, \"predicted_application\": \"BROWSING\", \"flow_id\": \"13.114.167.208:443-192.168.1.16:61733-tcp\"}, {\"row_index\": 13, \"predicted_application\": \"FT\", \"flow_id\": \"130.33.204.190:443-192.168.1.16:49730-tcp\"}, {\"row_index\": 14, \"predicted_application\": \"BROWSING\", \"flow_id\": \"162.159.36.1:443-192.168.1.16:49720-tcp\"}, {\"row_index\": 15, \"predicted_application\": \"BROWSING\", \"flow_id\": \"162.159.36.1:443-192.168.1.16:54369-tcp\"}, {\"row_index\": 16, \"predicted_application\": \"FT\", \"flow_id\": \"162.159.46.1:443-192.168.1.16:49715-tcp\"}, {\"row_index\": 17, \"predicted_application\": \"FT\", \"flow_id\": \"162.159.46.1:443-192.168.1.16:49716-tcp\"}, {\"row_index\": 18, \"predicted_application\": \"BROWSING\", \"flow_id\": \"162.159.46.1:443-192.168.1.16:49718-tcp\"}, {\"row_index\": 19, \"predicted_application\": \"BROWSING\", \"flow_id\": \"162.159.46.1:443-192.168.1.16:50568-tcp\"}]"
+}

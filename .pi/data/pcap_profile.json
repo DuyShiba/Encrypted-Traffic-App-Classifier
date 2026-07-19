@@ -1,0 +1,27 @@
+{
+  "pcap_file": ".pi/data/pcaps/sample_input.pcap",
+  "source": "pcap",
+  "max_pcap_packets": 200000,
+  "total_packets": 46131,
+  "ip_packets": 11847,
+  "non_ip_packets": 34284,
+  "tcp_packets": 11774,
+  "udp_packets": 63,
+  "tcp_443_packets": 11607,
+  "udp_443_packets": 0,
+  "tls_https_packet_records": 11607,
+  "tls_https_flows": 71,
+  "capture_duration_seconds": 83.797946,
+  "columns": [
+    "flow_id",
+    "src_ip",
+    "dst_ip",
+    "src_port",
+    "dst_port",
+    "protocol",
+    "timestamp",
+    "packet_size",
+    "direction",
+    "source"
+  ]
+}

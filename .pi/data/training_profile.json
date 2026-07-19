@@ -1,0 +1,27 @@
+{
+  "source": ".pi/data/raw_dataset.csv",
+  "label_column": "traffic_type",
+  "rows_in": 59706,
+  "rows_out": 59706,
+  "feature_columns": [
+    "duration",
+    "packet_count",
+    "total_bytes",
+    "bytes_sent",
+    "bytes_received",
+    "mean_packet_size",
+    "min_packet_size",
+    "max_packet_size",
+    "std_packet_size",
+    "mean_inter_arrival_time",
+    "std_inter_arrival_time",
+    "upload_download_ratio"
+  ],
+  "notes": [
+    "duration va flow IAT duoc doi tu microseconds sang seconds.",
+    "packet_count duoc uoc luong tu flowPktsPerSecond * duration_seconds.",
+    "total_bytes duoc uoc luong tu flowBytesPerSecond * duration_seconds.",
+    "bytes_sent/bytes_received duoc suy ra tu mean_fiat va mean_biat.",
+    "packet size min/max/std duoc suy ra vi raw dataset khong co truc tiep."
+  ]
+}

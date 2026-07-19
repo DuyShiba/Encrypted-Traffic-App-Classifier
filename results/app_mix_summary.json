@@ -1,0 +1,16 @@
+{
+  "total_flows": 71,
+  "application_counts": {
+    "BROWSING": 43,
+    "FT": 13,
+    "VPN-BROWSING": 8,
+    "VPN-FT": 7
+  },
+  "application_percentages": {
+    "BROWSING": 60.56,
+    "FT": 18.31,
+    "VPN-BROWSING": 11.27,
+    "VPN-FT": 9.86
+  },
+  "dominant_application": "BROWSING"
+}
